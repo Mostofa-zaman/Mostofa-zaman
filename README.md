@@ -1,16 +1,16 @@
-<!-- 🌊 Premium Header Banner -->
+ <!-- 🌊 Premium Header Banner -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6A00F4,50:00E5FF,100:6A00F4&height=200&section=header&text=Mostofa%20Zaman&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=28&desc=MERN%20Stack%20Developer%20%7C%20React%20%7C%20Next.js%20%7C%20TypeScript&descAlignY=55&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6A00F4,50:00C9D8,100:6A00F4&height=200&section=header&text=Mostofa%20Zaman&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=28&desc=Full%20Stack%20Developer%20%7C%20React%20%7C%20Next.js%20%7C%20TypeScript&descAlignY=55&descSize=18" />
 
 <div align="center">
 
 ## 👋 About Me
 
-Hi! I'm **Mostofa Zaman**, a passionate **Full-Stack Stack Developer** from Bangladesh. I enjoy building clean, modern, responsive, and scalable web applications.
+Hi! I'm **Mostofa Zaman**, a passionate **Full-Stack Developer** from Bangladesh. I enjoy building clean, modern, responsive, and scalable web applications.
 
-I work with **JavaScript, TypeScript, React, Next.js, Node.js, Express.js, and MongoDB** to turn ideas into functional digital experiences. I'm always exploring new technologies, improving my development skills, and focusing on writing clean and maintainable code.
+I work with **JavaScript, TypeScript, React, Next.js, Node.js, Express.js, and MongoDB** to turn ideas into functional digital experiences. I'm continuously exploring new technologies, improving my development skills, and focusing on writing clean and maintainable code.
 
-I love solving problems, building user-friendly interfaces, and continuously learning to become a better developer. 🚀
+I enjoy solving problems, developing user-friendly interfaces, and building complete web applications from frontend to backend. 🚀
 
 ---
 
@@ -28,7 +28,7 @@ I love solving problems, building user-friendly interfaces, and continuously lea
 
 ### 🗄️ Database & Authentication
 
-<img src="https://skillicons.dev/icons?i=mongodb,mongoose,firebase" />
+<img src="https://skillicons.dev/icons?i=mongodb,firebase" />
 
 ### 🔧 Development Tools
 
@@ -42,11 +42,11 @@ I love solving problems, building user-friendly interfaces, and continuously lea
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=litanMolla&show_icons=true&theme=default&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=Mostofa-zaman&show_icons=true&theme=tokyonight&hide_border=true" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=litanMolla&layout=compact&theme=default&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mostofa-zaman&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -56,23 +56,18 @@ I love solving problems, building user-friendly interfaces, and continuously lea
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/litanmolla/">
+<a href="https://www.linkedin.com/in/mostofa-zaman-72119b39b/">
   <img src="https://skillicons.dev/icons?i=linkedin" height="45" />
 </a>
 &nbsp;&nbsp;&nbsp;
 
-<a href="https://github.com/litanMolla">
+<a href="https://github.com/Mostofa-zaman">
   <img src="https://skillicons.dev/icons?i=github" height="45" />
 </a>
 &nbsp;&nbsp;&nbsp;
 
-<a href="mailto:litanmolla9@gmail.com">
+<a href="mailto:">
   <img src="https://skillicons.dev/icons?i=gmail" height="45" />
-</a>
-&nbsp;&nbsp;&nbsp;
-
-<a href="https://www.facebook.com/LITANMOLLA09">
-  <img src="https://cdn.simpleicons.org/facebook/1877F2" height="45" />
 </a>
 
 </div>
@@ -81,4 +76,4 @@ I love solving problems, building user-friendly interfaces, and continuously lea
 
 <!-- 🌊 Footer Wave -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6A00F4,50:00E5FF,100:6A00F4&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6A00F4,50:00C9D8,100:6A00F4&height=120&section=footer" />
