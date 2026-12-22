@@ -69,6 +69,9 @@ I enjoy solving problems, developing user-friendly interfaces, and building comp
 <a href="mailto:">
   <img src="https://skillicons.dev/icons?i=gmail" height="45" />
 </a>
+<a href="https://www.facebook.com/mostofa.zaman.7739">
+  <img src="https://cdn.simpleicons.org/facebook/1877F2" height="45" />
+</a>
 
 </div>
 
