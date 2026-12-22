@@ -1,6 +1,6 @@
 <!-- 🌊 Premium Header Banner -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6A00F4,50:00E5FF,100:6A00F4&height=200&section=header&text=LITAN%20MOLLA&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=28&desc=MERN%20Stack%20Developer%20%7C%20React%20%7C%20Next.js%20%7C%20TypeScript&descAlignY=55&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6A00F4,50:00E5FF,100:6A00F4&height=200&section=header&text=Mostofa%20Zaman&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=28&desc=MERN%20Stack%20Developer%20%7C%20React%20%7C%20Next.js%20%7C%20TypeScript&descAlignY=55&descSize=18" />
 
 <div align="center">
 
