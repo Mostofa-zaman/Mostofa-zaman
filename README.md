@@ -6,7 +6,7 @@
 
 ## 👋 About Me
 
-Hi! I'm **Litan Molla**, a passionate **MERN Stack Developer** from Bangladesh. I enjoy building clean, modern, responsive, and scalable web applications.
+Hi! I'm **Mostofa Zaman**, a passionate **Full-Stack Stack Developer** from Bangladesh. I enjoy building clean, modern, responsive, and scalable web applications.
 
 I work with **JavaScript, TypeScript, React, Next.js, Node.js, Express.js, and MongoDB** to turn ideas into functional digital experiences. I'm always exploring new technologies, improving my development skills, and focusing on writing clean and maintainable code.
 
