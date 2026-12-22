@@ -66,7 +66,7 @@ I enjoy solving problems, developing user-friendly interfaces, and building comp
 </a>
 &nbsp;&nbsp;&nbsp;
 
-<a href="mailto:">
+<a href="mailto:mostofazaman1234@gmail.com">
   <img src="https://skillicons.dev/icons?i=gmail" height="45" />
 </a>
 <a href="https://www.facebook.com/mostofa.zaman.7739">
